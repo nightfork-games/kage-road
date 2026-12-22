@@ -24,6 +24,12 @@ A free 3D samurai and ninja action RPG by NIGHTFORK GAMES. Travel the whole of E
 
 スマートフォンでは画面のボタンで遊べます。On phones, use the on-screen buttons.
 
+## みんなで遊ぶ / Online
+
+タイトルで「みんなで」を選び、友だちと同じ合言葉を入れます（8人まで）。サーバーはなく、プレイヤー同士が直接つながります。相手にIPアドレスが伝わることがあります。
+
+Choose Online and enter the same room password as your friends (up to 8 players). There is no server: players connect directly (WebRTC), so others may be able to see your IP address.
+
 ## 動かし方 / Run locally
 
 ビルドは不要です。フォルダを簡単なサーバーで開いてください。No build step.
@@ -39,3 +45,4 @@ python3 -m http.server 8000
 - 海岸線 Coastline: [Natural Earth](https://www.naturalearthdata.com) (public domain)
 - 描画 Rendering: [three.js](https://threejs.org) (MIT)
 - 書体 Fonts: Shippori Mincho, Yuji Boku, Oxanium (SIL Open Font License)
+- オンライン Online: [Trystero](https://github.com/dmotz/trystero) (MIT)
