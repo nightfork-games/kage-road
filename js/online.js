@@ -1,6 +1,6 @@
 // Online play without a server: players' browsers connect straight to each other (WebRTC, introduced by public Nostr relays).
 // Gives net.js the same small "room" interface that the claude.ai version uses.
-const MAX=8,APP='nightfork-games/kage-road/v1';
+const MAX=8,APP='nightfork-games/kage-road/v2';
 const clean=s=>s.normalize('NFKC').trim().toLowerCase();
 export async function openRoom(code,opt={}){
   const lib=await import('./trystero.js');const key=clean(code||'');let shard=1,room,send,me=null,conn=()=>{},peers=()=>{},mine={},dirty=0,alive=1;const who=new Map();
